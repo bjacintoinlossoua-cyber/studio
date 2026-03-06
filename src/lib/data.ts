@@ -7,6 +7,20 @@ export const dailyPackages = [
   { megas: "1024MB", price: 25 },
 ];
 
+export const weeklyPackages = [
+  { megas: "1.5GB", price: 50 },
+  { megas: "3GB", price: 90 },
+  { megas: "5GB", price: 140 },
+  { megas: "8GB", price: 200 },
+];
+
+export const monthlyPackages = [
+  { megas: "12GB", price: 300 },
+  { megas: "25GB", price: 550 },
+  { megas: "50GB", price: 950 },
+  { megas: "100GB", price: 1700 },
+];
+
 export const paymentInfo = {
   mPesa: {
     name: "Benavides Jacinto",
