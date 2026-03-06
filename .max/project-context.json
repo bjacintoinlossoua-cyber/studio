@@ -1,0 +1,73 @@
+{
+  "scanned_at": "2026-03-06T16:34:42.690Z",
+  "project_name": "studio",
+  "project_path": "/home/user/studio",
+  "type": [
+    "node"
+  ],
+  "languages": [
+    "TypeScript"
+  ],
+  "frameworks": [
+    "Next.js",
+    "TypeScript"
+  ],
+  "build_system": null,
+  "package_manager": "npm",
+  "entry_points": [
+    "src"
+  ],
+  "config_files": {
+    "package.json": {
+      "name": "nextn",
+      "version": "0.1.0",
+      "description": "",
+      "scripts": {
+        "dev": "next dev --turbopack -p 9002",
+        "genkit:dev": "genkit start -- tsx src/ai/dev.ts",
+        "genkit:watch": "genkit start -- tsx --watch src/ai/dev.ts",
+        "build": "NODE_ENV=production next build",
+        "start": "next start",
+        "lint": "next lint",
+        "typecheck": "tsc --noEmit"
+      }
+    },
+    "README.md": "# Firebase Studio\n\nThis is a NextJS starter in Firebase Studio.\n\nTo get started, take a look at src/app/page.tsx.\n"
+  },
+  "source_structure": [
+    "src"
+  ],
+  "dependencies": [
+    "@genkit-ai/google-genai",
+    "@hookform/resolvers",
+    "@radix-ui/react-accordion",
+    "@radix-ui/react-alert-dialog",
+    "@radix-ui/react-avatar",
+    "@radix-ui/react-checkbox",
+    "@radix-ui/react-collapsible",
+    "@radix-ui/react-dialog",
+    "@radix-ui/react-dropdown-menu",
+    "@radix-ui/react-label",
+    "@radix-ui/react-menubar",
+    "@radix-ui/react-popover",
+    "@radix-ui/react-progress",
+    "@radix-ui/react-radio-group",
+    "@radix-ui/react-scroll-area",
+    "@radix-ui/react-select",
+    "@radix-ui/react-separator",
+    "@radix-ui/react-slider",
+    "@radix-ui/react-slot",
+    "@radix-ui/react-switch",
+    "@radix-ui/react-tabs",
+    "@radix-ui/react-toast",
+    "@radix-ui/react-tooltip",
+    "class-variance-authority",
+    "clsx",
+    "date-fns",
+    "dotenv",
+    "embla-carousel-react",
+    "firebase",
+    "genkit"
+  ],
+  "description": "This is a NextJS starter in Firebase Studio."
+}
